@@ -1,0 +1,54 @@
+/* generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id    String    @id @default(cuid())
+  name  String
+  phone String
+  birthday String  
+  email String @unique
+  adv Boolean
+  dodoCoins Int  
+  cards Card[]
+  purchaseHistory Purchase[]
+  deliveryAddress DeliveryAddress[]
+  @@map("user")
+}
+
+model Card {
+  id String @id @default(cuid())
+  cardNumber String
+  cardDate String
+  cardCVV String
+
+  owner User @relation(fields: [ownerId], references: [id])
+  ownerId String
+  @@map("card")
+}
+
+model Purchase {
+  id String @id @default(cuid())
+  purchaseNumber Int
+  purchaseTime String
+  purchasePrice Int
+  purchasePaymentMethod String
+
+  owner User @relation(fields: [ownerId], references: [id])
+  ownerId String
+  @@map("purchase")
+}
+
+model DeliveryAddress {
+  id String @id @default(cuid())
+  deliveryAddress String
+
+  owner User @relation(fields: [ownerId], references: [id])
+  ownerId String
+  @@map("delivery_address")
+} */

@@ -11,8 +11,8 @@
 	"license": "ISC",
 	"dependencies": {
 		"@a2seven/yoo-checkout": "^1.1.4",
+		"@prisma/client": "^6.19.0",
 		"cors": "^2.8.5",
-		"dotenv": "^17.2.3",
 		"express": "^5.1.0",
 		"helmet": "^8.1.0",
 		"safe-regex": "^2.1.1",
@@ -23,7 +23,9 @@
 		"@types/cors": "^2.8.19",
 		"@types/express": "^5.0.5",
 		"@types/ws": "^8.18.1",
+		"dotenv": "^17.2.3",
 		"nodemon": "^3.1.10",
+		"prisma": "^6.19.0",
 		"tsconfig-paths": "^4.2.0",
 		"typescript": "^5.9.3"
 	}
